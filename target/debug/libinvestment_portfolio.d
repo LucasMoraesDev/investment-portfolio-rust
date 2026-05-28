@@ -1,0 +1,1 @@
+C:\Users\dell\Documents\Projetos\ V2\investment-portfolio-rust\target\debug\libinvestment_portfolio.rlib: C:\Users\dell\Documents\Projetos\ V2\investment-portfolio-rust\src\lib.rs C:\Users\dell\Documents\Projetos\ V2\investment-portfolio-rust\src\models.rs C:\Users\dell\Documents\Projetos\ V2\investment-portfolio-rust\src\portfolio.rs
